@@ -24,7 +24,7 @@ Hands-on experience across **six internships** spanning healthcare, finance, IT 
 - 🔭 Currently: **GCI World Program @ University of Tokyo** + **Huawei Big Data Track (DEPI)**
 - 🎓 B.Sc. Computational Science & AI — Zewail City, graduating **Jun 2026**
 - 📫 m.godafahmy@gmail.com
-- 📄 [Resume](https://drive.google.com/file/d/1QiucRPlh55soa7e8ZWJncJf2hIDdpKiB/view?usp=sharing) · [Portfolio](https://www.datascienceportfol.io/mariamgoda)
+- 📄 [Resume](https://drive.google.com/file/d/1QFjMeBAKhYHldoMMel_6k98tVl3Sfxml/view?usp=sharing) · [Portfolio](https://www.datascienceportfol.io/mariamgoda)
 
 ---
 
