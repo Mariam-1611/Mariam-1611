@@ -21,24 +21,16 @@ I'm a **Machine Learning & AI Engineer** and final-year **Data Science undergrad
 
 Hands-on experience across **six internships** spanning healthcare, finance, IT infrastructure, and big data — building everything from ETL pipelines and predictive models to real-time analytics systems and Flask API deployments. Currently exploring **multimodal AI, Speech Recognition, and Reinforcement Learning** to build adaptive, human-centered solutions.
 
-- 🔭 Currently: **GCI World Program @ University of Tokyo** + **Huawei Big Data Track (DEPI)**
 - 🎓 B.Sc. Computational Science & AI — Zewail City, graduating **Jun 2026**
 - 📫 m.godafahmy@gmail.com
-- 📄 [Resume](https://drive.google.com/file/d/1QFjMeBAKhYHldoMMel_6k98tVl3Sfxml/view?usp=sharing) · [Portfolio](https://www.datascienceportfol.io/mariamgoda)
+- 📄 [Resume](https://drive.google.com/file/d/1gS8KoTqGaxQRzVdP0Td98BYgBVASX1qJ/view?usp=sharing) · [Portfolio](https://www.datascienceportfol.io/mariamgoda)
 
 ---
 
 ## 💼 Work Experience
 
-### 🔹 Data Science and AI — GCI World Program | **The University of Tokyo**
-`Apr 2026 – Present · Remote`
-- Selected for a competitive international program in Data Science and AI led by the University of Tokyo
-- Engaging with global peers and faculty on advanced AI research and applied data science projects
-
----
-
 ### 🔹 AI & Data Science Trainee — Huawei Big Data Engineer Track | **Digital Egypt Pioneers Initiative (DEPI)**
-`Nov 2025 – Present · Cairo, Egypt`
+`Nov 2025 – July 2026 · Cairo, Egypt`
 - Training on big data ecosystems using Huawei technologies for scalable data engineering and analytics
 - Building end-to-end pipelines covering data ingestion, processing, and visualization
 - Applying big data concepts to real-world AI and ML use cases aligned with industry standards
